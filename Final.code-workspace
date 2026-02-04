@@ -1,0 +1,34 @@
+{
+	"folders": [
+		{
+			"path": "../Final"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../Week4picture"
+		},
+		{
+			"path": "../week6"
+		},
+		{
+			"path": "../week9"
+		},
+		{
+			"path": "../week13"
+		},
+		{
+			"path": "../Week14"
+		},
+		{
+			"path": "../week21"
+		},
+		{
+			"path": "../week23"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Final"
+	}
+}
